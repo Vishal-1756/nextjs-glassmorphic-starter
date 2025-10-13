@@ -11,11 +11,6 @@ A modern Next.js App Router starter with Tailwind CSS v4, shadcn/ui, GSAP animat
 - Glassmorphic UI via reusable `GlassCard`
 - Organized structure: `components/`, `hooks/`, `public/assets/`
 
-## Getting Started
-
-- Open the Preview, then Publish to Vercel from v0 when ready.
-- The runtime infers dependencies from imports (Next.js). No local install needed.
-
 ## Project Structure
 
 - `app/` — routing, pages, layout
@@ -42,8 +37,6 @@ You can integrate components from these libs by copying component source into `c
 If you later want to import the ReactBits SplitText snippet through the shadcn add URL variant (TypeScript + Tailwind):
 
 `https://reactbits.dev/r/SplitText-TS-TW`
-
-Note: v0 doesn’t run `npx` commands; copy the referenced snippet into `components/animated` and align it with the token system if you prefer their implementation over the included one.
 
 ## Theming
 
